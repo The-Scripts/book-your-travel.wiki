@@ -2,7 +2,7 @@
 
 In this page you find information about PHP code.
 
-## Database connection
+## 🔗 Database connection
 
 ### Changing info about database
 
